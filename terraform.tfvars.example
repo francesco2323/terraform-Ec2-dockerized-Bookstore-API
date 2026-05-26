@@ -1,0 +1,26 @@
+aws_region      = "us-east-1"
+project_name    = "bookstore-api"
+environment     = "dev"
+instance_type   = "t2.micro"
+
+# Set these when deploying outside default VPC/subnet layout.
+# vpc_id        = "vpc-xxxxxxxx"
+# subnet_id     = "subnet-xxxxxxxx"
+
+# Keep SSH disabled unless you need break-glass access.
+enable_ssh        = false
+allowed_ssh_cidrs = []
+
+allowed_http_cidrs = ["0.0.0.0/0"]
+root_volume_size   = 16
+
+repo_url      = "https://github.com/ondiacademy/ondia-aws-devops-azure-14.git"
+repo_branch   = "main"
+repo_dir      = "/opt/ondia-aws-devops-azure-14"
+app_rel_path  = "DevOps/projects/203-dockerization-bookstore-api-on-python-flask-mysql"
+compose_version = "v2.27.0"
+
+common_tags = {
+  Owner      = "cloud-team"
+  CostCenter = "training"
+}
